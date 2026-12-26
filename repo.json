@@ -1,0 +1,26 @@
+{
+  "packages": [
+    {
+      "id": "com.filimi.webos",
+      "title": "Filimi",
+      "shortDescription": "Movies and series",
+      "iconUri": "https://raw.githubusercontent.com/yodzus/app/main/icon.png",
+      "manifest": {
+        "id": "com.filimi.webos",
+        "version": "0.5.7",
+        "type": "web",
+        "title": "Filimi",
+        "appDescription": "Movies and series",
+        "vendor": "Filimi",
+        "iconUri": "https://raw.githubusercontent.com/yodzus/app/main/icon.png",
+        "sourceUrl": "https://github.com/yodzus/app",
+        "rootRequired": false,
+        "ipkUrl": "https://github.com/yodzus/app/releases/download/v0.5.7/com.filimi.webos_0.5.7_all.ipk",
+        "ipkHash": {
+          "sha256": "6d5480524cac6d70ce74793adeeac6ad6f9902d90fa44f4b7e7be44740c4e9b8"
+        },
+        "ipkSize": 313746
+      }
+    }
+  ]
+}
